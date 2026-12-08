@@ -1,7 +1,317 @@
 {
-  "api_quota_exceeded": true,
-  "error_msg": "Model gemini-flash-latest failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-3.8-flash, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 34.065488227s. [links {\n  description: \"Learn more about Gemini API quotas\"\n  url: \"https://aistudio.google.com/docs/rate-limits\"\n}\n, violations {\n  description: \"Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\"\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_requests\"\n  quota_id: \"GenerateRequestsPerMinutePerProjectPerModel-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-3.8-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n  quota_value: 5\n}\n, retry_delay {\n  seconds: 34\n}\n]",
-  "last_updated": "2026-12-07",
-  "tickets": [],
-  "matches": []
+  "tickets": [
+    {
+      "name": "Safe Anchor Slip",
+      "target_odds": "5.00",
+      "risk": "Low",
+      "date_range": "Today Only",
+      "total_odds": 5.1,
+      "picks": [
+        {
+          "match": "FCSB vs CFR Cluj",
+          "pick": "FCSB or Draw",
+          "market": "Double Chance",
+          "odds": 1.38,
+          "date": "2026-12-08"
+        },
+        {
+          "match": "Tottenham vs Southampton",
+          "pick": "Tottenham Win",
+          "market": "Match Winner",
+          "odds": 1.52,
+          "date": "2026-12-08"
+        },
+        {
+          "match": "Lyon vs Nice",
+          "pick": "Lyon or Draw",
+          "market": "Double Chance",
+          "odds": 1.35,
+          "date": "2026-12-08"
+        },
+        {
+          "match": "Denver Nuggets vs Oklahoma City Thunder",
+          "pick": "Nikola Jokic Over 12.5 Rebounds",
+          "market": "Player Rebounds",
+          "odds": 1.8,
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "name": "Value Combo Slip",
+      "target_odds": "10.00",
+      "risk": "Medium",
+      "date_range": "Today Only",
+      "total_odds": 9.85,
+      "picks": [
+        {
+          "match": "Eintracht Frankfurt vs Werder Bremen",
+          "pick": "Eintracht Frankfurt Win",
+          "market": "Match Winner",
+          "odds": 1.7,
+          "date": "2026-12-08"
+        },
+        {
+          "match": "Boston Celtics vs New York Knicks",
+          "pick": "Boston Celtics -4.5",
+          "market": "Point Spread",
+          "odds": 1.9,
+          "date": "2026-12-08"
+        },
+        {
+          "match": "Team Liquid vs MOUZ",
+          "pick": "MOUZ Win",
+          "market": "Match Winner",
+          "odds": 1.65,
+          "date": "2026-12-08"
+        },
+        {
+          "match": "Rapid Bucuresti vs Universitatea Craiova",
+          "pick": "Under 2.5 Goals",
+          "market": "Total Goals",
+          "odds": 1.85,
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "name": "High-Yield Slip",
+      "target_odds": "25.00",
+      "risk": "High",
+      "date_range": "Next 3 Days",
+      "total_odds": 25.73,
+      "picks": [
+        {
+          "match": "Ipswich Town vs Newcastle United",
+          "pick": "Newcastle United Win",
+          "market": "Match Winner",
+          "odds": 2.08,
+          "date": "2026-12-12"
+        },
+        {
+          "match": "Fulham vs Brentford",
+          "pick": "Draw",
+          "market": "Match Winner",
+          "odds": 3.56,
+          "date": "2026-12-12"
+        },
+        {
+          "match": "Liverpool vs Leeds United",
+          "pick": "Liverpool Win",
+          "market": "Match Winner",
+          "odds": 1.81,
+          "date": "2026-12-12"
+        },
+        {
+          "match": "1. FC K\u00f6ln vs RB Leipzig",
+          "pick": "RB Leipzig Win",
+          "market": "Match Winner",
+          "odds": 1.92,
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "name": "Speculative Loto Ticket",
+      "target_odds": "50.00+",
+      "risk": "Extreme",
+      "date_range": "Next 3 Days",
+      "total_odds": 234.98,
+      "picks": [
+        {
+          "match": "Manchester City vs Chelsea",
+          "pick": "Draw",
+          "market": "Match Winner",
+          "odds": 4.77,
+          "date": "2026-12-12"
+        },
+        {
+          "match": "Elche CF vs Sevilla",
+          "pick": "Draw",
+          "market": "Match Winner",
+          "odds": 3.53,
+          "date": "2026-12-11"
+        },
+        {
+          "match": "Udinese vs Frosinone",
+          "pick": "Draw",
+          "market": "Match Winner",
+          "odds": 3.92,
+          "date": "2026-12-11"
+        },
+        {
+          "match": "Fulham vs Brentford",
+          "pick": "Draw",
+          "market": "Match Winner",
+          "odds": 3.56,
+          "date": "2026-12-12"
+        }
+      ]
+    }
+  ],
+  "matches": [
+    {
+      "category": "football",
+      "country": "ROU",
+      "match": "FCSB vs CFR Cluj",
+      "pick": "FCSB or Draw",
+      "odds": 1.38,
+      "confidence": 85,
+      "market": "Double Chance",
+      "date_badge": "Today"
+    },
+    {
+      "category": "football",
+      "country": "ENG",
+      "match": "Tottenham vs Southampton",
+      "pick": "Tottenham Win",
+      "odds": 1.52,
+      "confidence": 80,
+      "market": "Match Winner",
+      "date_badge": "Today"
+    },
+    {
+      "category": "football",
+      "country": "ESP",
+      "match": "Valencia vs Real Betis",
+      "pick": "Both Teams to Score - Yes",
+      "odds": 1.75,
+      "confidence": 76,
+      "market": "Both Teams To Score",
+      "date_badge": "Today"
+    },
+    {
+      "category": "football",
+      "country": "ITA",
+      "match": "Fiorentina vs Torino",
+      "pick": "Over 2.5 Goals",
+      "odds": 1.88,
+      "confidence": 74,
+      "market": "Total Goals",
+      "date_badge": "Today"
+    },
+    {
+      "category": "football",
+      "country": "GER",
+      "match": "Eintracht Frankfurt vs Werder Bremen",
+      "pick": "Eintracht Frankfurt Win",
+      "odds": 1.7,
+      "confidence": 78,
+      "market": "Match Winner",
+      "date_badge": "Today"
+    },
+    {
+      "category": "football",
+      "country": "FRA",
+      "match": "Lyon vs Nice",
+      "pick": "Lyon or Draw",
+      "odds": 1.35,
+      "confidence": 84,
+      "market": "Double Chance",
+      "date_badge": "Today"
+    },
+    {
+      "category": "football",
+      "country": "ROU",
+      "match": "Rapid Bucuresti vs Universitatea Craiova",
+      "pick": "Under 2.5 Goals",
+      "odds": 1.85,
+      "confidence": 77,
+      "market": "Total Goals",
+      "date_badge": "Today"
+    },
+    {
+      "category": "tennis",
+      "country": "GLOBAL",
+      "match": "Carlos Alcaraz vs Jannik Sinner",
+      "pick": "Over 22.5 Games",
+      "odds": 1.85,
+      "confidence": 72,
+      "market": "Total Games",
+      "date_badge": "Today"
+    },
+    {
+      "category": "tennis",
+      "country": "GLOBAL",
+      "match": "Holger Rune vs Lorenzo Musetti",
+      "pick": "Holger Rune Win",
+      "odds": 1.62,
+      "confidence": 78,
+      "market": "Match Winner",
+      "date_badge": "Today"
+    },
+    {
+      "category": "nba",
+      "country": "USA",
+      "match": "Boston Celtics vs New York Knicks",
+      "pick": "Boston Celtics -4.5",
+      "odds": 1.9,
+      "confidence": 75,
+      "market": "Point Spread",
+      "date_badge": "Today"
+    },
+    {
+      "category": "nba",
+      "country": "USA",
+      "match": "Los Angeles Lakers vs Golden State Warriors",
+      "pick": "Over 228.5 Points",
+      "odds": 1.88,
+      "confidence": 76,
+      "market": "Total Points",
+      "date_badge": "Today"
+    },
+    {
+      "category": "nba",
+      "country": "USA",
+      "match": "Denver Nuggets vs Oklahoma City Thunder",
+      "pick": "Nikola Jokic Over 12.5 Rebounds",
+      "odds": 1.8,
+      "confidence": 81,
+      "market": "Player Rebounds",
+      "date_badge": "Today"
+    },
+    {
+      "category": "nba",
+      "country": "USA",
+      "match": "Milwaukee Bucks vs Miami Heat",
+      "pick": "Giannis Antetokounmpo Over 28.5 Points",
+      "odds": 1.85,
+      "confidence": 80,
+      "market": "Player Points",
+      "date_badge": "Today"
+    },
+    {
+      "category": "cs2",
+      "country": "GLOBAL",
+      "match": "Natus Vincere vs Vitality",
+      "pick": "Natus Vincere Map 1 Win",
+      "odds": 1.72,
+      "confidence": 75,
+      "market": "Map 1 Winner",
+      "date_badge": "Today"
+    },
+    {
+      "category": "cs2",
+      "country": "GLOBAL",
+      "match": "FaZe Clan vs G2 Esports",
+      "pick": "Over 2.5 Maps",
+      "odds": 1.95,
+      "confidence": 70,
+      "market": "Total Maps",
+      "date_badge": "Today"
+    },
+    {
+      "category": "cs2",
+      "country": "GLOBAL",
+      "match": "Team Liquid vs MOUZ",
+      "pick": "MOUZ Win",
+      "odds": 1.65,
+      "confidence": 77,
+      "market": "Match Winner",
+      "date_badge": "Today"
+    }
+  ],
+  "api_quota_exceeded": false,
+  "error_msg": "",
+  "last_updated": "2026-12-08"
 }
