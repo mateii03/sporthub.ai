@@ -1,134 +1,130 @@
 {
   "tickets": [
     {
-      "name": "Safe Anchor Slip",
-      "target_odds": 5.0,
+      "title": "Safe Anchor Slip",
+      "target_odds": 5.1,
       "risk": "Low",
       "date_range": "Today Only",
-      "total_odds": 5.05,
-      "picks": [
+      "legs": [
         {
-          "match": "Crystal Palace vs Arsenal",
-          "pick": "Arsenal Win",
+          "match": "FCSB vs CFR Cluj",
+          "pick": "FCSB 1X (Double Chance)",
+          "odds": 1.45,
+          "confidence": 85
+        },
+        {
+          "match": "Alex de Minaur vs Cameron Norrie",
+          "pick": "Alex de Minaur to Win",
+          "odds": 1.55,
+          "confidence": 84
+        },
+        {
+          "match": "Boston Celtics vs Indiana Pacers",
+          "pick": "Boston Celtics Moneyline",
           "odds": 1.4,
-          "date": "2026-12-27"
+          "confidence": 88
         },
         {
-          "match": "Coventry City vs Chelsea",
-          "pick": "Chelsea Win",
-          "odds": 1.67,
-          "date": "2026-12-27"
-        },
-        {
-          "match": "Manchester United vs Nottingham Forest",
-          "pick": "Over 2.5 Goals",
-          "odds": 1.66,
-          "date": "2026-12-27"
-        },
-        {
-          "match": "FCSB vs Rapid Bucharest",
-          "pick": "Double Chance FCSB or Draw",
-          "odds": 1.3,
-          "date": "2026-12-27"
+          "match": "Team Vitality vs Natus Vincere",
+          "pick": "Team Vitality Map 1 Winner",
+          "odds": 1.62,
+          "confidence": 80
         }
       ]
     },
     {
-      "name": "Value Combo Slip",
-      "target_odds": 10.0,
+      "title": "Value Combo Slip",
+      "target_odds": 10.35,
       "risk": "Medium",
       "date_range": "Today Only",
-      "total_odds": 10.19,
-      "picks": [
+      "legs": [
         {
-          "match": "Coventry City vs Chelsea",
-          "pick": "Chelsea Win & Over 1.5 Goals",
-          "odds": 1.85,
-          "date": "2026-12-27"
+          "match": "Sheffield United vs West Bromwich Albion",
+          "pick": "Under 2.5 Goals",
+          "odds": 1.7,
+          "confidence": 80
         },
         {
-          "match": "Manchester United vs Nottingham Forest",
-          "pick": "Manchester United Win",
-          "odds": 2.11,
-          "date": "2026-12-27"
+          "match": "Denver Nuggets vs Utah Jazz",
+          "pick": "Over 228.5 Total Points",
+          "odds": 1.88,
+          "confidence": 81
         },
         {
-          "match": "Crystal Palace vs Arsenal",
-          "pick": "Arsenal Win & Under 4.5 Goals",
-          "odds": 1.65,
-          "date": "2026-12-27"
+          "match": "Aryna Sabalenka vs Qinwen Zheng",
+          "pick": "Aryna Sabalenka -1.5 Sets",
+          "odds": 1.8,
+          "confidence": 76
         },
         {
-          "match": "Boston Celtics vs New York Knicks",
-          "pick": "Boston Celtics -4.5",
-          "odds": 1.58,
-          "date": "2026-12-27"
+          "match": "Los Angeles Lakers vs Sacramento Kings",
+          "pick": "Los Angeles Lakers -3.5",
+          "odds": 1.8,
+          "confidence": 79
         }
       ]
     },
     {
-      "name": "High-Yield Slip",
-      "target_odds": 25.0,
+      "title": "High-Yield Slip",
+      "target_odds": 25.26,
       "risk": "High",
       "date_range": "Next 3 Days",
-      "total_odds": 25.17,
-      "picks": [
+      "legs": [
         {
-          "match": "Tottenham Hotspur vs Brighton and Hove Albion",
-          "pick": "Tottenham Hotspur Win",
-          "odds": 2.76,
-          "date": "2026-12-29"
-        },
-        {
-          "match": "Manchester United vs Nottingham Forest",
-          "pick": "Manchester United Win",
-          "odds": 2.11,
-          "date": "2026-12-27"
+          "match": "Hull City vs Leeds United",
+          "pick": "Leeds United to Win",
+          "odds": 1.88,
+          "confidence": 75
         },
         {
           "match": "Tottenham Hotspur vs Brighton and Hove Albion",
-          "pick": "Over 2.5 Goals",
-          "odds": 1.78,
-          "date": "2026-12-29"
+          "pick": "Both Teams to Score & Over 2.5 Goals",
+          "odds": 1.95,
+          "confidence": 72
         },
         {
-          "match": "Coventry City vs Chelsea",
-          "pick": "Chelsea -1.0 Asian Handicap",
-          "odds": 2.42,
-          "date": "2026-12-27"
+          "match": "Everton vs Manchester City",
+          "pick": "Manchester City -1.5 Asian Handicap",
+          "odds": 2.55,
+          "confidence": 68
+        },
+        {
+          "match": "Fulham vs Arsenal",
+          "pick": "Arsenal to Win & Both Teams to Score",
+          "odds": 2.7,
+          "confidence": 65
         }
       ]
     },
     {
-      "name": "Speculative Loto Ticket",
-      "target_odds": 50.0,
+      "title": "Speculative Loto Ticket",
+      "target_odds": 54.2,
       "risk": "Extreme",
       "date_range": "Next 3 Days",
-      "total_odds": 113.1,
-      "picks": [
+      "legs": [
         {
           "match": "Tottenham Hotspur vs Brighton and Hove Albion",
-          "pick": "Draw",
-          "odds": 3.4,
-          "date": "2026-12-29"
+          "pick": "Match Draw",
+          "odds": 3.42,
+          "confidence": 55
         },
         {
-          "match": "Manchester United vs Nottingham Forest",
-          "pick": "Draw",
-          "odds": 3.7,
-          "date": "2026-12-27"
+          "match": "Hull City vs Leeds United",
+          "pick": "Match Draw",
+          "odds": 3.6,
+          "confidence": 52
         },
         {
-          "match": "Crystal Palace vs Arsenal",
-          "pick": "Arsenal Win & Both Teams to Score",
-          "odds": 3.1,
-          "date": "2026-12-27"
+          "match": "Everton vs Manchester City",
+          "pick": "Manchester City to Win",
+          "odds": 1.63,
+          "confidence": 82
         },
         {
-          "match": "Coventry City vs Chelsea",
-          "pick": "Chelsea Win & Both Teams to Score",
-          "odds": 2.9,
-          "date": "2026-12-27"
+          "match": "Fulham vs Arsenal",
+          "pick": "Fulham vs Arsenal Draw & Over 2.5 Goals",
+          "odds": 2.7,
+          "confidence": 50
         }
       ]
     }
@@ -137,160 +133,130 @@
     {
       "category": "football",
       "country": "ENG",
-      "match": "Coventry City vs Chelsea",
-      "pick": "Chelsea Win",
-      "odds": 1.67,
-      "confidence": 82,
-      "market": "Match Result (1X2)",
-      "date_badge": "Today"
-    },
-    {
-      "category": "football",
-      "country": "ENG",
-      "match": "Manchester United vs Nottingham Forest",
-      "pick": "Manchester United Win",
-      "odds": 2.11,
-      "confidence": 75,
-      "market": "Match Result (1X2)",
-      "date_badge": "Today"
-    },
-    {
-      "category": "football",
-      "country": "ENG",
-      "match": "Crystal Palace vs Arsenal",
-      "pick": "Arsenal Win",
-      "odds": 1.4,
-      "confidence": 88,
-      "market": "Match Result (1X2)",
-      "date_badge": "Today"
-    },
-    {
-      "category": "football",
-      "country": "ROU",
-      "match": "FCSB vs Rapid Bucharest",
-      "pick": "FCSB Win",
-      "odds": 2.05,
-      "confidence": 76,
-      "market": "Match Result (1X2)",
-      "date_badge": "Today"
-    },
-    {
-      "category": "football",
-      "country": "ROU",
-      "match": "CFR Cluj vs Universitatea Craiova",
+      "match": "Sheffield United vs West Bromwich Albion",
       "pick": "Under 2.5 Goals",
-      "odds": 1.72,
-      "confidence": 81,
+      "odds": 1.7,
+      "confidence": 80,
       "market": "Total Goals",
       "date_badge": "Today"
     },
     {
       "category": "football",
-      "country": "FRA",
-      "match": "Lyon vs Rennes",
-      "pick": "Over 2.5 Goals",
-      "odds": 1.8,
-      "confidence": 79,
-      "market": "Total Goals",
-      "date_badge": "Today"
-    },
-    {
-      "category": "football",
-      "country": "FRA",
-      "match": "Lille vs Monaco",
-      "pick": "Both Teams to Score",
-      "odds": 1.68,
-      "confidence": 83,
-      "market": "Both Teams to Score",
+      "country": "ROU",
+      "match": "FCSB vs CFR Cluj",
+      "pick": "FCSB to Win or Draw",
+      "odds": 1.45,
+      "confidence": 85,
+      "market": "Double Chance",
       "date_badge": "Today"
     },
     {
       "category": "football",
       "country": "ESP",
-      "match": "Real Betis vs Athletic Bilbao",
-      "pick": "Draw",
-      "odds": 3.25,
-      "confidence": 68,
-      "market": "Match Result (1X2)",
+      "match": "Elche vs Racing Santander",
+      "pick": "Both Teams to Score",
+      "odds": 1.85,
+      "confidence": 75,
+      "market": "Both Teams To Score",
       "date_badge": "Today"
     },
     {
       "category": "football",
       "country": "ITA",
-      "match": "Udinese vs Bologna",
-      "pick": "Bologna Win",
-      "odds": 2.3,
-      "confidence": 74,
-      "market": "Match Result (1X2)",
+      "match": "Palermo vs Sampdoria",
+      "pick": "Over 2.5 Goals",
+      "odds": 1.95,
+      "confidence": 72,
+      "market": "Total Goals",
+      "date_badge": "Today"
+    },
+    {
+      "category": "football",
+      "country": "FRA",
+      "match": "Auxerre vs Dunkerque",
+      "pick": "Auxerre to Win",
+      "odds": 1.62,
+      "confidence": 82,
+      "market": "Match Result",
       "date_badge": "Today"
     },
     {
       "category": "football",
       "country": "GER",
-      "match": "St. Pauli vs Hamburger SV",
-      "pick": "Both Teams to Score",
-      "odds": 1.65,
-      "confidence": 84,
-      "market": "Both Teams to Score",
-      "date_badge": "Today"
-    },
-    {
-      "category": "nba",
-      "country": "USA",
-      "match": "Boston Celtics vs New York Knicks",
-      "pick": "Boston Celtics -4.5",
-      "odds": 1.91,
-      "confidence": 80,
-      "market": "Point Spread",
-      "date_badge": "Today"
-    },
-    {
-      "category": "nba",
-      "country": "USA",
-      "match": "LA Lakers vs Golden State Warriors",
-      "pick": "Over 228.5 Points",
-      "odds": 1.87,
-      "confidence": 78,
-      "market": "Game Total",
-      "date_badge": "Today"
-    },
-    {
-      "category": "nba",
-      "country": "USA",
-      "match": "Denver Nuggets vs Oklahoma City Thunder",
-      "pick": "Nikola Jokic Over 12.5 Rebounds",
-      "odds": 1.83,
-      "confidence": 85,
-      "market": "Player Props",
+      "match": "SV Elversberg vs Magdeburg",
+      "pick": "SV Elversberg -0.5",
+      "odds": 1.9,
+      "confidence": 74,
+      "market": "Asian Handicap",
       "date_badge": "Today"
     },
     {
       "category": "tennis",
       "country": "GLOBAL",
       "match": "Alex de Minaur vs Cameron Norrie",
-      "pick": "Alex de Minaur Win",
+      "pick": "Alex de Minaur to Win",
       "odds": 1.55,
-      "confidence": 86,
+      "confidence": 84,
       "market": "Match Winner",
       "date_badge": "Today"
     },
     {
       "category": "tennis",
       "country": "GLOBAL",
-      "match": "Iga Swiatek vs Elena Rybakina",
-      "pick": "Over 21.5 Games",
+      "match": "Aryna Sabalenka vs Qinwen Zheng",
+      "pick": "Aryna Sabalenka -1.5 Sets",
+      "odds": 1.8,
+      "confidence": 76,
+      "market": "Set Handicap",
+      "date_badge": "Today"
+    },
+    {
+      "category": "basketball",
+      "country": "USA",
+      "match": "Boston Celtics vs Indiana Pacers",
+      "pick": "Boston Celtics -7.5",
+      "odds": 1.9,
+      "confidence": 78,
+      "market": "Point Spread",
+      "date_badge": "Today"
+    },
+    {
+      "category": "basketball",
+      "country": "USA",
+      "match": "Denver Nuggets vs Utah Jazz",
+      "pick": "Over 228.5 Points",
+      "odds": 1.88,
+      "confidence": 81,
+      "market": "Game Total",
+      "date_badge": "Today"
+    },
+    {
+      "category": "basketball",
+      "country": "USA",
+      "match": "Minnesota Timberwolves vs Dallas Mavericks",
+      "pick": "Anthony Edwards Over 26.5 Points",
       "odds": 1.85,
       "confidence": 77,
-      "market": "Total Games",
+      "market": "Player Props",
+      "date_badge": "Today"
+    },
+    {
+      "category": "basketball",
+      "country": "USA",
+      "match": "Los Angeles Lakers vs Sacramento Kings",
+      "pick": "Los Angeles Lakers Moneyline",
+      "odds": 1.72,
+      "confidence": 79,
+      "market": "Match Winner",
       "date_badge": "Today"
     },
     {
       "category": "cs2",
       "country": "GLOBAL",
       "match": "Team Vitality vs Natus Vincere",
-      "pick": "Team Vitality Win",
-      "odds": 1.72,
-      "confidence": 79,
+      "pick": "Team Vitality to Win",
+      "odds": 1.68,
+      "confidence": 80,
       "market": "Match Winner",
       "date_badge": "Today"
     },
@@ -299,13 +265,33 @@
       "country": "GLOBAL",
       "match": "FaZe Clan vs G2 Esports",
       "pick": "Over 2.5 Maps",
-      "odds": 1.95,
-      "confidence": 76,
-      "market": "Total Maps",
+      "odds": 1.92,
+      "confidence": 73,
+      "market": "Map Total",
+      "date_badge": "Today"
+    },
+    {
+      "category": "cs2",
+      "country": "GLOBAL",
+      "match": "Team Liquid vs HEROIC",
+      "pick": "Team Liquid -1.5 Handicap",
+      "odds": 2.1,
+      "confidence": 68,
+      "market": "Map Handicap",
+      "date_badge": "Today"
+    },
+    {
+      "category": "tennis",
+      "country": "GLOBAL",
+      "match": "Ben Shelton vs Lorenzo Musetti",
+      "pick": "Ben Shelton to Win",
+      "odds": 1.65,
+      "confidence": 81,
+      "market": "Match Winner",
       "date_badge": "Today"
     }
   ],
   "api_quota_exceeded": false,
   "error_msg": "",
-  "last_updated": "2026-12-27"
+  "last_updated": "2026-12-28"
 }
